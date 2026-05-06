@@ -90,11 +90,50 @@
 
 // __________________________________________________________________________
 
-const color = prompt("Введите цвет светофора:");
-const colorStop = document.querySelector(".stop");
-const colorGo = document.querySelector(".go");
-if(color === 'красный') {
-    colorStop.style.backgroundColor = 'red';
-}else if(color === 'зеленый') {
-    colorGo.style.backgroundColor = 'green';
-}
+// const color = prompt("Введите цвет светофора:");
+// const colorStop = document.querySelector(".stop");
+// const colorGo = document.querySelector(".go");
+// if(color === 'красный') {
+//     colorStop.style.backgroundColor = 'red';
+// }else if(color === 'зеленый') {
+//     colorGo.style.backgroundColor = 'green';
+// }
+//  __________________________________________________________________________
+
+const blockElement = document.querySelector("#block");
+const textElement = document.querySelector("#text");
+
+blockElement.addEventListener("mousemove", (event) => {
+  textElement.innerText = "x:" + event.offsetX + " y:" + event.offsetY;
+});
+
+// ___________________________________________________________________________
+
+const plusButton = document.querySelector("#plus");
+const minusButton = document.querySelector("#minus");
+const resultElement = document.querySelector("#result");
+
+let result = null;
+
+plusButton.addEventListener("click", () => {
+  if (result === null) {
+    result = 0;
+  } else {
+    result++;
+  }
+  resultElement.innerText = result;
+});
+minusButton.addEventListener("click", () => {
+  if (result === null) {
+    result = 0;
+  } else {
+    result--;
+  }
+  resultElement.innerText = result;
+});
+
+// ____________________________________________________________________________
+const inputColorElement = document.querySelector("#inputColor");
+inputColorElement.addEventListener("input", (event) => {
+  document.body.style.backgroundColor = event.target.value;
+});

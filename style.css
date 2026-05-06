@@ -1,16 +1,16 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-#container{
+/* #container{
     margin: 20px auto;
     padding: 25px 10px;
     border-radius: 10px;
 
     
-}
-#color{
+} */
+/* #color{
     margin: 20px auto;
     max-width: 140px;
     height: 150px;
@@ -22,10 +22,50 @@
     border: 1px solid black;
     border-radius: 30px;
 
-}
-span{
+} */
+/* span{
     padding: 20px 15px;
     border: 1px solid black;
     border-radius: 100%;
     color: white;
+} */
+
+#block {
+  width: 500px;
+  height: 500px;
+  border: 1px solid black;
+  margin: 20px 40px;
+  #text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    font-size: 20px;
+  }
 }
+
+#container{
+    margin: 20px;
+}
+#result {
+  font-size: 19px;
+  padding: 5px 25px;
+}
+button {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+#backColor {
+  margin: 30px;
+  #inputColor{
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(62, 62, 62);
+    color: white;
+    
+  }
+}
+
